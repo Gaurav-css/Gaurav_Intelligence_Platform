@@ -1,0 +1,10 @@
+-- RAG Query Evaluation Samples --
+
+Sample Query 1: 
+What are the recurring themes across the ingested textbooks?
+
+Sample Query 2:
+Can you summarize the primary themes of this book and explain why it is highly recommended?
+
+Sample Query 3:
+How does the author handle character development and world-building based on the extracted description?
