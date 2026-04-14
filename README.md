@@ -280,4 +280,4 @@ npm run dev
 
 ## 📄 License
 
-This project was built as an internship assessment submission. All rights reserved.
+This project was built as an assessmentonly By gaurav. All rights reserved.
